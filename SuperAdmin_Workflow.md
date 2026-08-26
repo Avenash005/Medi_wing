@@ -1,3 +1,4 @@
+### SUPER ADMIN WORKFLOW
                     SUPER ADMIN
                          │
        ┌─────────────────┼─────────────────┐
@@ -74,3 +75,76 @@
                                           │
                                           ↓
                                    HOSPITAL SYSTEM
+
+### HOSPITAL WORKFLOW
+
+                         HOSPITAL STAFF
+                               │
+                               ↓
+                          LOGIN
+                               │
+                               ↓
+                      HOSPITAL DASHBOARD
+                               │
+                ┌──────────────┼──────────────┐
+                ↓              ↓              ↓
+             PATIENTS       DEVICES        ALERTS
+                │              │              │
+                ↓              ↓              ↓
+          Patient List     Watch Status    Emergency
+                │              │              │
+                └──────────────┼──────────────┘
+                               ↓
+                       LIVE MONITORING
+                               │
+                               ↓
+                        PATIENT HEALTH
+                               │
+                    ┌──────────┴──────────┐
+                    ↓                     ↓
+               🟢 NORMAL              🟡 WARNING
+                    │                     │
+                    ↓                     ↓
+              No action             Monitor patient
+                                          │
+                                          ↓
+                                   Health worsens?
+                                          │
+                                          ↓
+                                   🔴 EMERGENCY
+                                          │
+                    ┌─────────────────────┼─────────────────────┐
+                    ↓                     ↓                     ↓
+              SENSOR DATA            GPS LOCATION         EVENT DETAILS
+                    │                     │                     │
+                    └─────────────────────┼─────────────────────┘
+                                          ↓
+                                  EMERGENCY SCREEN
+                                          │
+                              ┌───────────┴───────────┐
+                              ↓                       ↓
+                         AMBULANCE                 DRONE
+                              │                       │
+                              ↓                       ↓
+                         DISPATCH                  DISPATCH
+                              │                       │
+                              └───────────┬───────────┘
+                                          ↓
+                                  LIVE MAP TRACKING
+                                          │
+                              ┌───────────┴───────────┐
+                              ↓                       ↓
+                         AMBULANCE                 DRONE
+                              │                       │
+                              ↓                       ↓
+                          ARRIVES               DELIVERS SUPPLIES
+                              │                       │
+                              └───────────┬───────────┘
+                                          ↓
+                                  PATIENT ASSISTED
+                                          │
+                                          ↓
+                                  EMERGENCY RESOLVED
+                                          │
+                                          ↓
+                                  SAVE EVENT HISTORY
